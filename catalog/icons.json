@@ -7299,6 +7299,7 @@
         "light": "#22C55E"
       },
       "nerdFontNames": [ "dev-vim" ],
+      "applications": [ "editor" ],
       "editorFiletypes": [
         "vim",
         "viminfo",
@@ -53625,8 +53626,7 @@
         "dark": "#FEFEFE",
         "light": "#FEFEFE"
       },
-      "nerdFontNames": [ "md-microsoft_visual_studio_code" ],
-      "applications": [ "editor" ]
+      "nerdFontNames": [ "md-microsoft_visual_studio_code" ]
     },
     {
       "glyph": "󰨟",
