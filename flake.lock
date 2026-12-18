@@ -39,11 +39,11 @@
     "mini-nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1791558529,
-        "narHash": "sha256-tTbFbBDTNSEJYloJmNeNbtiR4bh3/9tlOxUL/RsYaFY=",
+        "lastModified": 1797588249,
+        "narHash": "sha256-3RbpRiHCWggRyUjLs1Up7cGtQa3zoVMYBfMZejBcRCg=",
         "owner": "nvim-mini",
         "repo": "mini.nvim",
-        "rev": "9ee72c26ac1440ee6c95ce708c1d739684be316a",
+        "rev": "e94284c2a9f0aeda0b3f84c2f60b34b871e07ac7",
         "type": "github"
       },
       "original": {
@@ -131,11 +131,11 @@
     "simple-icons": {
       "flake": false,
       "locked": {
-        "lastModified": 1791680490,
-        "narHash": "sha256-3BtvB42wtLA/2Ss3BcSq99RDVs5BjtbAuER3F96Xesc=",
+        "lastModified": 1797515241,
+        "narHash": "sha256-fLlYm3GNP1+UXwZ5d/23o2neR9TxIQDNgDzzuWKodac=",
         "owner": "simple-icons",
         "repo": "simple-icons",
-        "rev": "dc7b10662a0a2cfdfc9305e2a2b06c023c30724a",
+        "rev": "f2d2ed1f1615f6a07958b923cad9454c6961e352",
         "type": "github"
       },
       "original": {
