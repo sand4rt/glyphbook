@@ -846,7 +846,7 @@
 {"glyph":"","color":{"dark":"#5865F2","light":"#5865F2"},"nerdFontNames":["dev-discordjs"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["dev-djangorest"]}
 {"glyph":"","color":{"dark":"#003B57","light":"#003B57"},"nerdFontNames":["dev-sqlite"],"domains":["sqlite.org","*.sqlite.org"]}
-{"glyph":"","color":{"dark":"#22C55E","light":"#22C55E"},"nerdFontNames":["dev-vim"],"editorFiletypes":["vim","viminfo","vroom"]}
+{"glyph":"","color":{"dark":"#22C55E","light":"#22C55E"},"nerdFontNames":["dev-vim"],"applications":["editor"],"editorFiletypes":["vim","viminfo","vroom"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["dev-dotnetcore"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["dev-dropwizard"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["dev-dynamodb"]}
@@ -2948,7 +2948,7 @@
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["fa-cubes"]}
 {"glyph":"","color":{"dark":"#1769FF","light":"#1769FF"},"nerdFontNames":["fa-behance"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["fa-behance_square","fa-square_behance"]}
-{"glyph":"","color":{"dark":"#66C0F4","light":"#1B2838"},"nerdFontNames":["fa-steam"],"domains":["steamcommunity.com","steampowered.com","*.steamcommunity.com","*.steampowered.com"]}
+{"glyph":"","color":{"dark":"#66C0F4","light":"#1B2838"},"nerdFontNames":["fa-steam"],"applications":["steam"],"domains":["steamcommunity.com","steampowered.com","*.steamcommunity.com","*.steampowered.com"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["fa-square_steam","fa-steam_square"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["fa-recycle"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["fa-automobile","fa-car"]}
@@ -3367,7 +3367,7 @@
 {"glyph":"","color":{"dark":"#1177AA","light":"#1177AA"},"nerdFontNames":["linux-dwm"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["linux-enlightenment"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["linux-fluxbox"]}
-{"glyph":"","color":{"dark":"#06B6D4","light":"#06B6D4"},"nerdFontNames":["linux-hyprland"],"domains":["hypr.land"],"editorFiletypes":["hyprlang"]}
+{"glyph":"","color":{"dark":"#06B6D4","light":"#06B6D4"},"nerdFontNames":["linux-hyprland"],"domains":["hypr.land","*.hypr.land"],"editorFiletypes":["hyprlang"]}
 {"glyph":"","color":{"dark":"#52C0FF","light":"#52C0FF"},"nerdFontNames":["linux-i3"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["linux-jwm"]}
 {"glyph":"","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["linux-qtile"]}
@@ -5475,7 +5475,7 @@
 {"glyph":"󰛓","color":{"dark":"#EF4444","light":"#EF4444"},"nerdFontNames":["md-feather"],"files":["tclsh.rc"],"editorFiletypes":["tcl"]}
 {"glyph":"󰛔","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-find_replace"]}
 {"glyph":"󰛕","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-flash_outline"]}
-{"glyph":"󰛖","color":{"dark":"#EF4444","light":"#EF4444"},"nerdFontNames":["md-format_font"],"editorFiletypes":["bdf"]}
+{"glyph":"󰛖","color":{"dark":"#EF4444","light":"#EF4444"},"nerdFontNames":["md-format_font"],"domains":["nerdfonts.com","*.nerdfonts.com"],"editorFiletypes":["bdf"]}
 {"glyph":"󰛗","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-format_page_break"]}
 {"glyph":"󰛘","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-format_pilcrow"]}
 {"glyph":"󰛙","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-garage"]}
@@ -6315,7 +6315,7 @@
 {"glyph":"󰨛","color":{"dark":"#3B82F6","light":"#3B82F6"},"nerdFontNames":["md-vhs"],"editorFiletypes":["vhs"]}
 {"glyph":"󰨜","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-video_vintage"]}
 {"glyph":"󰨝","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-view_dashboard_outline"]}
-{"glyph":"󰨞","color":{"dark":"#FEFEFE","light":"#FEFEFE"},"nerdFontNames":["md-microsoft_visual_studio_code"],"applications":["editor"]}
+{"glyph":"󰨞","color":{"dark":"#FEFEFE","light":"#FEFEFE"},"nerdFontNames":["md-microsoft_visual_studio_code"]}
 {"glyph":"󰨟","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-vote"]}
 {"glyph":"󰨠","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-vote_outline"]}
 {"glyph":"󰨡","color":{"dark":"#8B949E","light":"#8B949E"},"nerdFontNames":["md-microsoft_windows_classic"]}

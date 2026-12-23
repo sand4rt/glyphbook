@@ -25342,6 +25342,7 @@
         "light": "#1B2838"
       },
       "nerdFontNames": [ "fa-steam" ],
+      "applications": [ "steam" ],
       "domains": [
         "steamcommunity.com",
         "steampowered.com",
@@ -29179,7 +29180,10 @@
         "light": "#06B6D4"
       },
       "nerdFontNames": [ "linux-hyprland" ],
-      "domains": [ "hypr.land" ],
+      "domains": [
+        "hypr.land",
+        "*.hypr.land"
+      ],
       "editorFiletypes": [ "hyprlang" ]
     },
     {
@@ -46752,6 +46756,10 @@
         "light": "#EF4444"
       },
       "nerdFontNames": [ "md-format_font" ],
+      "domains": [
+        "nerdfonts.com",
+        "*.nerdfonts.com"
+      ],
       "editorFiletypes": [ "bdf" ]
     },
     {

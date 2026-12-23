@@ -183,6 +183,8 @@ assert generated.glyphbook.icons.git.added.glyph == generated.glyphbook.icons.ne
 assert generated.glyphbook.icons.git.deleted.glyph == generated.glyphbook.icons.nerdFonts."oct-diff_removed".glyph;
 assert generated.glyphbook.icons.git.ignored.glyph == generated.glyphbook.icons.nerdFonts."oct-diff_ignored".glyph;
 assert generated.glyphbook.icons.git.modified.glyph == generated.glyphbook.icons.nerdFonts."oct-diff_modified".glyph;
+assert generated.glyphbook.icons.git.renamed.glyph == generated.glyphbook.icons.nerdFonts."oct-diff_renamed".glyph;
+assert generated.glyphbook.icons.git.copied.glyph == generated.glyphbook.icons.nerdFonts."oct-copy".glyph;
 assert generated.glyphbook.icons.git.untracked.glyph == generated.glyphbook.icons.nerdFonts."md-checkbox_blank_circle_outline".glyph;
 assert generated.glyphbook.icons.websiteFallbackColor == "#112233";
 assert (generated.glyphbook.icons.resolve {

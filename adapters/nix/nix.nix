@@ -151,6 +151,8 @@ catalogData
     untracked = nerdFonts."md-checkbox_blank_circle_outline";
     ignored = nerdFonts."oct-diff_ignored";
     deleted = nerdFonts."oct-diff_removed";
+    renamed = nerdFonts."oct-diff_renamed";
+    copied = nerdFonts."oct-copy";
   };
   diagnostics = {
     error = nerdFonts."md-skull".glyph;
